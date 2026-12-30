@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="League Of Legends Script Auto Accept Accept R banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1c2010"/><stop offset="1" stop-color="#101108"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#bef264" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#34d399" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#bef264"/>
+<text x="96" y="258" fill="#f4f8e8" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="71" font-weight="700" letter-spacing="-1">League Of Legends Script</text><text x="96" y="343" fill="#f4f8e8" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="71" font-weight="700" letter-spacing="-1">Auto Accept Accept R</text>
+<text x="96" y="409" fill="#a5ae90" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Build orders, Unit counters and Match log in one offline panel.</text>
+<text x="96" y="548" fill="#a5ae90" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>
