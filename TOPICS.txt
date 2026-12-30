@@ -1,0 +1,17 @@
+league-of-legends-script-auto-accept
+legends-script
+script-auto
+auto-accept
+accept-accept
+league-of-legends
+legends-script-auto
+build-orders
+unit-counters
+match-log
+economy-plan
+reset-history
+session-notes
+league-of-legends-windows
+league-of-legends-tool
+league-of-legends-progress-tracker
+league-of-legends-stats-tracker

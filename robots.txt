@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://terminusmousechannel.github.io/league-of-legends-script-auto-accept-accept-r/sitemap.xml
